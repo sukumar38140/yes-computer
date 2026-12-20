@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 364 208" fill="none" role="img" aria-label="Yes Computers YES emblem">
+  <defs>
+    <linearGradient id="yesOrange" x1="66" y1="176" x2="176" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D95D07"/>
+      <stop offset="50%" stop-color="#EE7812"/>
+      <stop offset="100%" stop-color="#F98F1D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- White left arm of Y -->
+  <path d="M8 6H50L90 86L66 110L8 6Z" fill="#FFFFFF"/>
+
+  <!-- Orange curved swoosh of Y -->
+  <path d="M164 12C178 26 180 54 146 92C116 125 86 155 68 176C54 157 62 132 92 98C122 64 156 36 164 12Z" fill="url(#yesOrange)"/>
+
+  <!-- White lower crescent accent -->
+  <path d="M120 116C98 134 86 164 104 198C74 178 76 146 120 116Z" fill="#FFFFFF"/>
+
+  <!-- Connected geometric ES with clean gaps from crescent & between E/S -->
+  <path d="M162 104H218L212 120H164C155 120 150 125 150 134V150C150 159 155 164 164 164H324C334 164 339 161 339 157C339 152 334 150 324 150H260C241 150 231 141 231 127C231 113 241 104 260 104H354V120H260C251 120 247 123 247 127C247 131 251 134 260 134H324C346 134 357 143 357 157C357 171 346 180 324 180H162C142 180 133 170 133 150V134C133 114 142 104 162 104Z" fill="#FFFFFF"/>
+  <!-- E middle bar -->
+  <path d="M148 135H214L219 148H148V135Z" fill="#FFFFFF"/>
+</svg>
